@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Modele : copier ce fichier sous le nom recharge-ds.xml, puis remplacer CHANGE_ME
+     par le mot de passe MySQL local. recharge-ds.xml est ignore par Git. -->
+<datasources xmlns="urn:jboss:domain:datasources:7.1">
+	<!-- Nom JNDI utilise dans META-INF/persistence.xml -->
+	<datasource jndi-name="java:/rechargeDS" pool-name="rechargeDS_Pool" enabled="true" use-java-context="true">
+		<connection-url>jdbc:mysql://localhost:3306/recharge_db</connection-url>
+		<driver>mysql</driver>
+		<!-- Necessaire au controle de disponibilite quand deux clients reservent en meme temps -->
+		<transaction-isolation>TRANSACTION_READ_COMMITTED</transaction-isolation>
+		<security>
+			<user-name>root</user-name>
+			<password>CHANGE_ME</password>
+		</security>
+	</datasource>
+</datasources>

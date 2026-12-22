@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Voiture électrique branchée à une borne de recharge">
+  <defs>
+    <linearGradient id="car" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c9d8ea"/></linearGradient>
+    <linearGradient id="borne" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f4f8fc"/><stop offset="1" stop-color="#b9cade"/></linearGradient>
+    <radialGradient id="halo"><stop offset="0" stop-color="#19e68c" stop-opacity=".38"/><stop offset="1" stop-color="#19e68c" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="330" cy="215" r="205" fill="url(#halo)"/>
+  <g fill="#1c3b63">
+    <path d="M40 330V210h52v120zM100 330V160h60v170zM168 330V230h46v100zM222 330V130h56v200zM286 330V190h60v140zM354 330V150h50v180zM412 330V220h60v110z"/>
+  </g>
+  <g fill="#31588a">
+    <path d="M112 176h10v12h-10zM136 176h10v12h-10zM112 202h10v12h-10zM136 202h10v12h-10zM234 146h10v12h-10zM256 146h10v12h-10zM234 172h10v12h-10zM256 172h10v12h-10zM366 166h10v12h-10zM384 192h10v12h-10zM52 226h10v12H52zM300 204h10v12h-10z"/>
+  </g>
+  <path d="M20 352h600" stroke="#4d75a8" stroke-width="4" stroke-linecap="round"/>
+  <!-- borne -->
+  <rect x="508" y="338" width="92" height="14" rx="4" fill="#8fa6c2"/>
+  <rect x="518" y="132" width="72" height="208" rx="14" fill="url(#borne)"/>
+  <rect x="530" y="148" width="48" height="44" rx="6" fill="#0b1f3a"/>
+  <path d="M557 152l-14 20h10l-3 16 15-21h-11z" fill="#19e68c"/>
+  <rect x="530" y="204" width="48" height="6" rx="3" fill="#19e68c"/>
+  <circle cx="554" cy="236" r="10" fill="#0b1f3a"/>
+  <!-- voiture -->
+  <path d="M72 312c-8-26 0-52 26-60l58-14 58-50c12-10 26-14 42-14h72c20 0 36 6 50 20l44 44 34 8c20 5 28 22 26 42l-2 24c-1 8-6 12-14 12H92c-10 0-16-4-20-12z" fill="url(#car)"/>
+  <path d="M184 236l42-36c8-7 17-10 28-10h28v46zM294 190h34c14 0 26 5 36 15l31 31H294z" fill="#17375e"/>
+  <path d="M74 296h402" stroke="#19e68c" stroke-width="5"/>
+  <path d="M78 262c14-6 26-6 34-4l-6 16H76z" fill="#ffe08a"/>
+  <path d="M474 258l-18-4v18h22z" fill="#ff7a7a"/>
+  <rect x="306" y="248" width="26" height="6" rx="3" fill="#8fa6c2"/>
+  <g><circle cx="152" cy="322" r="36" fill="#0a1830"/><circle cx="152" cy="322" r="19" fill="#c9d8ea"/><circle cx="152" cy="322" r="7" fill="#0a1830"/>
+  <circle cx="394" cy="322" r="36" fill="#0a1830"/><circle cx="394" cy="322" r="19" fill="#c9d8ea"/><circle cx="394" cy="322" r="7" fill="#0a1830"/></g>
+  <!-- cable -->
+  <path d="M554 238c0 74-44 88-66 62-14-17-20-26-38-26" fill="none" stroke="#19e68c" stroke-width="7" stroke-linecap="round"/>
+  <rect x="432" y="265" width="22" height="18" rx="5" fill="#0b1f3a"/>
+  <g fill="#19e68c"><path d="M486 96l-14 20h9l-3 14 14-19h-9zM74 130l-11 16h7l-2 11 11-15h-7z" opacity=".8"/></g>
+</svg>

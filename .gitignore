@@ -1,0 +1,20 @@
+# Fichiers compiles
+/build/
+*.class
+*.war
+
+# Datasource locale : contient le mot de passe MySQL
+# (modele a copier : recharge-ds.xml.example)
+/src/main/webapp/WEB-INF/recharge-ds.xml
+
+# Notes de travail et documents personnels
+/ARCHITECTURE.md
+/ENVIRONMENT.md
+/rapport/
+
+# Systeme et editeurs
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.metadata/
